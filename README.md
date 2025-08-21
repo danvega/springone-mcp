@@ -162,6 +162,8 @@ This allows the MCP server to be deployed publicly and accessed by any MCP-compa
         - https://start.spring.io/
         - https://docs.spring.io/spring-ai/reference/index.html
         - https://modelcontextprotocol.io/docs/getting-started/intro
+        - https://github.com/danvega/springone-mcp
+        - https://github.com/danvega/beehiiv-mcp-server
 - Ask claude (web or desktop) how many sessions are at SpringOne this year
     - The model wasn't trained on this data
     - It will now invoke tools to try gather the data it needs to answer that question

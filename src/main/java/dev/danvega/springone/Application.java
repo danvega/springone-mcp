@@ -30,4 +30,5 @@ public class Application {
 	public List<McpServerFeatures.SyncResourceSpecification> springOneResources(SpeakersResource speakersResource) {
 	    return speakersResource.listResources();
 	}
+
 }
